@@ -1,0 +1,22 @@
+ORBITA WEBSITE — START HERE
+
+IMPORTANT: Open the PROJECT FOLDER, not an individual HTML file.
+
+1. Extract ORBITA_Updated_Website.zip.
+2. In VS Code choose File > Open Folder.
+3. Select the folder named ORBITA_Updated.
+4. In the Explorer, right-click index.html and choose Open with Live Server.
+5. The login page should open. After entering any valid email and a password, click Enter ORBITA to reach home.html.
+6. Use the navigation links:
+   - Home
+   - About Us
+   - Experiences (scrolls to the section on Home)
+   - Contact
+   - Login
+
+If Live Server was already running:
+- Click Go Live / Stop Live Server to stop it.
+- Re-open the ORBITA_Updated folder using File > Open Folder.
+- Right-click index.html and choose Open with Live Server again.
+
+Do not open a folder named index.html. index.html is a FILE inside the ORBITA_Updated folder.
